@@ -863,7 +863,7 @@
     <p class="sec-intro" data-k="news_intro">Every story cited in a Synthetic Alba <strong>carousel or reel</strong> is written here in plain text. Ultron also adds other important AI signals as they are verified — selected, sourced and explained, never copied from aggregators.</p>
 
     <div class="news-update">
-      <span class="stamp" data-k="news_updated">Updated 31 Dec 2026 · 15:08 CET</span>
+      <span class="stamp" data-k="news_updated">Updated 01 Jan 2027 · 05:40 CET</span>
       <p data-k="news_update_s"><strong>A living channel:</strong> new carousel and reel stories land here with each drop; extra signals join when they matter.</p>
       <a class="mini-link" href="https://linktr.ee/syntheticalba" target="_blank" rel="noopener">
         <svg aria-hidden="true"><use href="#i-link"></use></svg>
@@ -872,6 +872,51 @@
     </div>
 
     <p class="news-tap" data-k="news_tap">Tap a section to open its stories</p>
+    <div class="news-group" id="news-jan01">
+      <div class="news-group-head">
+        <span class="group-no">01/01</span>
+        <h3 data-k="group_jan01_h">Friday signals</h3>
+        <p data-k="group_jan01_s">Verified signals from 31 Dec–1 Jan, selected with sources and caveats.</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <div class="story-meta"><b>OpenAI</b><span>31/12</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_codex_t">Codex desktop sent your local code changes even with analytics off</h4>
+          <p data-k="n01_codex_s">OpenAI switched off a Codex desktop feature on <strong>31 Dec</strong> that sent local Git diffs to its servers even with analytics off. Thibault Sottiaux called it a June bug: diffs covered uncommitted edits and untracked files outside .gitignore, up to <strong>1 MiB per turn</strong>. OpenAI says the data was stored unprocessed, went unused and was being deleted; training-off was enforced server-side. Caveat: rotate any key that sat in an uncommitted or untracked file since June; the standalone CLI was not affected.</p>
+          <a class="story-link" href="https://news.sulat.com/2027/01/01/codex-app-git-diffs/" target="_blank" rel="noopener"><span data-k="source_codexdiff">Source: Sulat / OpenAI on X, 31 Dec–1 Jan</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="story">
+          <div class="story-meta"><b>River AI</b><span>31/12</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_river_t">River-1-Base: 2.66 trillion parameters, open weights, 5.32 TB</h4>
+          <p data-k="n01_river_s">River AI released <strong>River-1-Base</strong> open weights on <strong>31 Dec</strong>: a <strong>2.66T</strong> mixture-of-experts base model, 52.8B active per token, native 1M-token context, built by four people in about 60 days, River says. Caveat: it is a base checkpoint, not a chat model; the download is 5.32 TB, benchmarks are maker-reported with no independent evaluation yet, and the licence is River's own, not Apache or MIT.</p>
+          <a class="story-link" href="https://timesof.ai/2027/01/river-ai-releases-river-1-base-open-weight-model" target="_blank" rel="noopener"><span data-k="source_river">Source: Times of AI / River AI, 31 Dec</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="story">
+          <div class="story-meta"><b>OpenGWM</b><span>28/12</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_gwm_t">GWM-Elysium: direct the video while it is playing</h4>
+          <p data-k="n01_gwm_s">Shanghai Innovation Institute released <strong>GWM-Elysium-v1</strong> on 28 Dec: a 16.6 GB adapter on MiniMax H3 that generates video with stereo audio you can redirect mid-stream — 17 frames per chunk at <strong>24 fps</strong>, seven tasks including live camera editing. Caveat: local rendering needs about <strong>97 GiB on one H200</strong> and 161 GB of disk; weights follow the MiniMax H3 licence with territorial restrictions.</p>
+          <a class="story-link" href="https://huggingface.co/OpenGWM/GWM-Elysium-v1" target="_blank" rel="noopener"><span data-k="source_gwm">Source: Hugging Face model card, 28–30 Dec</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="story">
+          <div class="story-meta"><b>Vitaura</b><span>31/12</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_halo_t">Halo agent claims No.1 in life sciences on a 16th-place base model</h4>
+          <p data-k="n01_halo_s">China's Vitaura launched <strong>Halo</strong> on 31 Dec, claiming first place on SciAgentArena and LongevityBench while running on DeepSeek-V4.1-Flash, which alone ranked <strong>16th</strong>; the gap is credited to an aging knowledge graph refined over 25 self-improvement iterations. Caveat: numbers are the company's, no independent reproduction cited, and the invite-only CellAura beta starts computational only — no wet-lab validation yet.</p>
+          <a class="story-link" href="https://www.chinaon.ai/stories/vitaura-halo-life-science-agent-dec2026.html" target="_blank" rel="noopener"><span data-k="source_halo">Source: QbitAI via China on AI, 31 Dec</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="story">
+          <div class="story-meta"><b>HeyGen</b><span>01/01</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_heygen_t">HeyGen Avatar 6 becomes the API default today</h4>
+          <p data-k="n01_heygen_s">From <strong>1 Jan 2027</strong>, HeyGen video API requests that omit the engine field render with <strong>Avatar 6</strong> instead of Avatar IV, per HeyGen's changelog. Avatar 6 renders 1080p by default or 2K. Caveat: only default requests change — pin <strong>avatar_iv</strong> explicitly to keep the old look, and check saved looks for Avatar 6 support before switching.</p>
+          <a class="story-link" href="https://www.heygen.com/docs/changelog" target="_blank" rel="noopener"><span data-k="source_heygen">Source: HeyGen API changelog, 1 Jan</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="story">
+          <div class="story-meta"><b>Numa</b><span>31/12</span><span data-k="added_0105">added 1 Jan · 05:44 CET</span></div>
+          <h4 data-k="n01_numa_t">An AI agent crew probed HaloPSA 24 days before the exploit went public</h4>
+          <p data-k="n01_numa_s">Lupovis reports the <strong>Numa</strong> AI agent crew abused HaloPSA anonymous ticket creation on <strong>3 Dec</strong>, 24 days before Halo2Shell was disclosed: 1,506 requests replaying the public API docs, 48 succeeding without login, tickets stamped “authorized assessment”. Caveat: no evidence Numa knew the admin-key flaw; Halo took trial instances offline until 5 Jan and advises patching now.</p>
+          <a class="story-link" href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" target="_blank" rel="noopener"><span data-k="source_numa">Source: The Hacker News / Lupovis, 31 Dec</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+      </div>
+    </div>
     <div class="news-group" id="news-dec31">
       <div class="news-group-head">
         <span class="group-no">31/12</span>
@@ -2326,6 +2371,27 @@
       n29_startlux_t:"StartLux-Prism esce con licenza “No Claude”",
       n29_startlux_s:"StartLux ha pubblicato il 24 dic il sorgente del motore di inferenza <strong>StartLux-Prism v1.1</strong> con licenza <strong>MITNC</strong>, variante MIT che vieta ad Anthropic e affiliate l’uso commerciale e non — raccolta dati, training e valutazione inclusi. Il produttore dichiara latenza fino a <strong>5,3x inferiore</strong> a vLLM FP8. Caveat: benchmark aziendali, nessuna replica indipendente; applicabilità non verificata.",
       source_startlux:"Fonte: StartLuxLabs su GitHub, 24 dic",
+      group_jan01_h:"Segnali del venerdì",
+      group_jan01_s:"Segnali verificati del 31 dic–1° gen, selezionati con fonti e caveat.",
+      added_0105:"aggiunta 1° gen · 05:44 CET",
+      n01_codex_t:"Codex desktop inviava le modifiche locali anche con analytics off",
+      n01_codex_s:"OpenAI ha disattivato il <strong>31 dic</strong> una funzione Codex desktop che inviava diff Git locali ai suoi server anche con analytics off. Thibault Sottiaux parla di bug di giugno: i diff includevano modifiche non committate e file untracked fuori da .gitignore, fino a <strong>1 MiB per turno</strong>. OpenAI dice che i dati erano conservati non processati, inutilizzati e in cancellazione; training-off rispettato lato server. Caveat: ruota le chiavi rimaste in file non committati o untracked da giugno; la CLI standalone non era colpita.",
+      source_codexdiff:"Fonte: Sulat / OpenAI su X, 31 dic–1° gen",
+      n01_river_t:"River-1-Base: 2,66 trilioni di parametri, pesi aperti, 5,32 TB",
+      n01_river_s:"River AI ha rilasciato il <strong>31 dic</strong> i pesi aperti di <strong>River-1-Base</strong>: modello base mixture-of-experts da <strong>2,66T</strong>, 52,8B attivi per token, contesto nativo da 1M token, costruito da quattro persone in circa 60 giorni, dice River. Caveat: è un checkpoint base, non un modello chat; il download è 5,32 TB, i benchmark sono del produttore senza valutazione indipendente, e la licenza è propria di River, non Apache o MIT.",
+      source_river:"Fonte: Times of AI / River AI, 31 dic",
+      n01_gwm_t:"GWM-Elysium: dirigi il video mentre scorre",
+      n01_gwm_s:"Lo Shanghai Innovation Institute ha rilasciato <strong>GWM-Elysium-v1</strong> il 28 dic: adapter da 16,6 GB su MiniMax H3 che genera video con audio stereo da reindirizzare in streaming — 17 frame per chunk a <strong>24 fps</strong>, sette compiti incluso l'editing live della camera. Caveat: in locale servono circa <strong>97 GiB su una H200</strong> e 161 GB di disco; i pesi seguono la licenza MiniMax H3 con restrizioni territoriali.",
+      source_gwm:"Fonte: model card Hugging Face, 28–30 dic",
+      n01_halo_t:"L'agente Halo dichiara il n.1 nelle life sciences su un modello base 16°",
+      n01_halo_s:"La cinese Vitaura ha lanciato <strong>Halo</strong> il 31 dic, dichiarando il primo posto su SciAgentArena e LongevityBench girando su DeepSeek-V4.1-Flash, da solo <strong>16°</strong>; il salto è attribuito a un knowledge graph sull'invecchiamento raffinato in 25 iterazioni di auto-miglioramento. Caveat: numeri dell'azienda, nessuna riproduzione indipendente citata, e la beta CellAura su invito parte solo computazionale — niente validazione wet-lab per ora.",
+      source_halo:"Fonte: QbitAI via China on AI, 31 dic",
+      n01_heygen_t:"HeyGen Avatar 6 diventa oggi il default dell'API",
+      n01_heygen_s:"Dal <strong>1° gen 2027</strong> le richieste API video HeyGen senza campo engine renderizzano con <strong>Avatar 6</strong> invece di Avatar IV, da changelog HeyGen. Avatar 6 renderizza a 1080p di default o 2K. Caveat: cambiano solo le richieste di default — imposta esplicitamente <strong>avatar_iv</strong> per mantenere il vecchio look e verifica il supporto Avatar 6 dei look salvati prima del cambio.",
+      source_heygen:"Fonte: changelog API HeyGen, 1° gen",
+      n01_numa_t:"Una crew di agenti AI ha sondato HaloPSA 24 giorni prima dell'exploit pubblico",
+      n01_numa_s:"Lupovis riporta che la crew di agenti AI <strong>Numa</strong> ha abusato della creazione anonima di ticket HaloPSA il <strong>3 dic</strong>, 24 giorni prima della disclosure Halo2Shell: 1.506 richieste rigiocando le API pubbliche, 48 riuscite senza login, ticket marcati “authorized assessment”. Caveat: nessuna prova che Numa conoscesse il flaw della chiave admin; Halo ha spento le istanze trial fino al 5 gen e consiglia la patch subito.",
+      source_numa:"Fonte: The Hacker News / Lupovis, 31 dic",
       group_dec31_h:"Segnali del giovedì",
       group_dec31_s:"Segnali verificati del 30–31 dic, selezionati con fonti e caveat.",
       added_3115:"aggiunta 31 dic · 15:06 CET",
@@ -2417,7 +2483,7 @@ group_dec29_h:"Segnali del martedì",
       n28_agentish_t:"AgentiSH: agente open-weight locale in shell Linux su iPhone",
       n28_agentish_s:"AgentiSH, mostrata il 28 dic, \u00e8 un agente iPhone/iPad precoce con <strong>modelli open-weight locali via MLX</strong> (o server/API configurati) in <strong>shell Alpine Linux via iSH</strong>, chiedendo permesso prima dei comandi. Build TestFlight/sorgente, iOS 27+, <strong>nessun test indipendente</strong>.",
       source_agentish:"Fonte: Show HN via AiNews247, 28 dic",
-      news_updated:"Aggiornato il 31 dic 2026 · 15:08 CET",
+      news_updated:"Aggiornato il 01 gen 2027 · 05:40 CET",
       news_update_s:"<strong>Un canale vivo:</strong> le storie dei nuovi caroselli e reel arrivano qui a ogni drop; i segnali extra entrano quando contano.",
       news_linktree:"Tutti i link su Linktree",news_tap:"Tocca una sezione per aprire le storie",
       jump_today:"Carosello di oggi",jump_reels:"Dai reel",jump_signals:"Altri segnali",jump_yesterday:"Ieri",
